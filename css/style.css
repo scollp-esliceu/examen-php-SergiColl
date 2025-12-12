@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* ROOT */
+
+root {
+    --primary-color: #daa520;
+    --secondary-color: #ff8c00;
+    --font-family: 'Roboto', sans-serif;
+}
+
+/* GENERALS */
+
+html {
+    box-sizing: border-box;
+    font-size: 62.5%;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-family);
+    font-weight: 700;
+}
+
+*, *:before, *:after {
+    box-sizing: inherit;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+header {
+    background-color: #333;
+    padding: 1rem 0;
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    justify-content: center;
+}
+
+header a {
+    color: white;
+    font-size: 2.4rem;
+    margin: 0 2rem;
+}
+
+header a:hover {
+    text-decoration: underline;
+    color: var(--primary-color);
+}
+
+/* INDEX PHP */
+
+.hero {
+    background-image: url(/uploads/hero.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 5rem;
+    color: black;
+    margin-top: 20vh;
+}
+
+.hero p {
+    font-size: 2.4rem;
+    color: black;
+}
+
+.hero button {
+    margin-top: 2rem;
+    padding: 1rem 2rem;
+    font-size: 2rem;
+    margin-top: 20rem;
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 0.7rem;
+    cursor: pointer;
+}
+
+.hero button:hover {
+    transform: scale(1.05);
+    background-color: var(--secondary-color);
+}
+
+/* FORMULARI */
+
+.form-container {
+    height: 100%;
+}
+
+.login-form {
+    max-width: 40rem;
+    height: 70%;
+    margin: 4rem auto;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 2rem;
+    border: 0.1rem solid #ccc;
+    border-radius: 0.7rem;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.1);
+}
+
+.login-form h2 {
+    text-align: center;
+    font-size: 3rem;
+}
+
+.login-form label {
+    font-size: 1.8rem;
+}
+
+.login-form input {
+    padding: 1rem;
+    font-size: 1.6rem;
+    border: 0.1rem solid #ccc;
+    border-radius: 0.5rem;
+}
+
+.login-form button {
+    padding: 1rem;
+    font-size: 2rem;
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 0.7rem;
+    cursor: pointer;
+}
+
+.login-form button:hover {
+    transform: scale(1.05);
+    background-color: var(--secondary-color);
+}
+
+/* GALERIA */
+
+.galeria {
+
+  display: grid;
+
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+
+  gap: 1rem;
+
+}
+
+.galeria img {
+
+  width: 100%;
+
+  aspect-ratio: 1 / 1;
+
+  object-fit: cover;
+
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #333;
+    padding: 1rem 0;
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+footer p {
+    color: white;
+    font-size: 1.4rem;
+}
+
+@media (min-width: 600px) {
+    .hero h1 {
+        font-size: 8rem;
+    }
+
+    .hero p {
+        font-size: 3rem;
+    }
+}
+
+@media (max-width: 400px) {
+    header {
+        flex-direction: column;
+    }
+
+    header a {
+        font-size: 1.8rem;
+        margin: 0 1rem;
+    }
+}
